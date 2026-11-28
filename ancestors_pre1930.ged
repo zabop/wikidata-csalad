@@ -34823,9 +34823,12 @@
 1 NAME Menyhért /Kanotay/
 1 SEX M
 1 BIRT
-2 DATE 1756
+2 DATE 2 NOV 1756
 1 FAMS @F26@
-1 NOTE Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 FAMC @F2629@
+1 NOTE Kanotai Kanotay (Kanotay de Kanota); land and castle owner at Zajezda and Maruševec (Croatia). Son of Ferenc Kanotay and Barbara Zaversky, born (or baptised) 2 NOV 1756: Tötösy de Zepetnek, Records of
+2 CONC  the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26). That table also lists a daughter Anna born 1773, early for a father born 1756. Source: Tötösy de Z
+2 CONC epetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
 0 @I770@ INDI
 1 NAME Folmar I/III
 1 SEX M
@@ -36775,7 +36778,10 @@
 1 BIRT
 2 DATE 1765
 1 FAMS @F26@
-1 NOTE Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 FAMC @F2634@
+1 NOTE Noble (nob.) Vukassovich, also spelled Vukasović. Daughter of György Vukassovich and Antonia Aichelburg von Rothenturn: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay d
+2 CONC e Kanota section (6.7, p. 102) and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26. Those two passages give her birth year as 1756; the Orssich section (p. 98) gives 1765, kept here. Sour
+2 CONC ce: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
 0 @I9@ INDI
 1 NAME Auguste /Kun(t)z/
 1 SEX F
@@ -46704,4 +46710,120 @@
 1 HUSB @I4278@
 1 WIFE @I4279@
 1 CHIL @I4280@
+0 @I4281@ INDI
+1 NAME Ferenc /Kanotay/
+1 SEX M
+1 BIRT
+2 DATE ABT 1729
+1 FAMS @F2629@
+1 FAMC @F2631@
+1 NOTE Kanotai Kanotay; vice-governor (alispán) of Varasd county. Married Barbara Zaversky in 1756. Son of György Kanotay and Lucia Konszky; father of Menyhért. Tötösy gives his birth as 1729/30 (an estimate
+2 CONC ). Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4282@ INDI
+1 NAME Barbara /Zaversky/
+1 SEX F
+1 BIRT
+2 DATE ABT 1730
+1 FAMS @F2629@
+1 FAMC @F2630@
+1 NOTE Zaversjei Zaversky (Zaversky de Zaversje). Married Ferenc Kanotay in 1756; daughter of Josip Zaversky and Barbara Zmajlović. Tötösy gives her birth as 1730/35 (an estimate). Source: Tötösy de Zepetnek
+2 CONC , Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4283@ INDI
+1 NAME Josip /Zaversky/
+1 SEX M
+1 FAMS @F2630@
+1 NOTE Zaversjei Zaversky; named only as father of Barbara Zaversky. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26)
+2 CONC .
+0 @I4284@ INDI
+1 NAME Barbara /Zmajlović/
+1 SEX F
+1 FAMS @F2630@
+1 NOTE Noble (nob.) Zmajlović; named only as mother of Barbara Zaversky. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02
+2 CONC .26).
+0 @I4285@ INDI
+1 NAME György /Kanotay/
+1 SEX M
+1 BIRT
+2 DATE 1700
+1 DEAT
+2 DATE 1773
+1 FAMS @F2631@
+1 FAMC @F2632@
+1 NOTE Kanotai Kanotay; juror (esküdt) of Muraköz 1747-1752. Husband of Countess Lucia Konszky; father of Ferenc. Tötösy's table makes him son of Péter Kanotay, whose birth it estimates as 1681/85, leaving t
+2 CONC he father only about 15-19 at György's birth in 1700. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4286@ INDI
+1 NAME Lucia /Konszky/
+1 SEX F
+1 BIRT
+2 DATE 1712
+1 FAMS @F2631@
+1 NOTE Countess (gróf) Konszchinai Konszky. Wife of György Kanotay; mother of Ferenc, whose birth Tötösy estimates as 1729/30. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), K
+2 CONC anotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4287@ INDI
+1 NAME Péter /Kanotay/
+1 SEX M
+1 BIRT
+2 DATE ABT 1681
+1 FAMS @F2632@
+1 FAMC @F2633@
+1 NOTE Kanotai Kanotay; named with his father György and brother Mihály in the 1707 patent of nobility. Wife unknown (N.N.); father of György (1700-1773). Tötösy gives his birth as 1681/85 (an estimate), tig
+2 CONC ht against his son's birth in 1700. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4288@ INDI
+1 NAME György /Kanotay/
+1 SEX M
+1 BIRT
+2 DATE ABT 1650
+1 FAMS @F2633@
+1 NOTE Kanotay de Kanota; juror (esküdt) of Muraköz. Received the patent of nobility with coat of arms from King Joseph I, Vienna, 16 MAY 1707 (proclaimed in Zala county 1710), with his sons Mihály and Péter
+2 CONC , for service in the Turkish wars under Counts Miklós and Ádám Zrínyi: Bojničić-Kninski, Der Adel von Kroatien und Slavonien (1899), p. 83, as quoted by Tötösy. Husband of Judit Horváth. Tötösy gives 
+2 CONC his birth as 1650/55 (an estimate). Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102; version 2026.02.26).
+0 @I4289@ INDI
+1 NAME Judit /Horváth/
+1 SEX F
+1 FAMS @F2633@
+1 NOTE Palicsnai Horváth (Horváth de Palicsna). Wife of György Kanotay; mother of Mihály and Péter. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6
+2 CONC .7, p. 102; version 2026.02.26).
+0 @I4290@ INDI
+1 NAME György /Vukassovich/
+1 SEX M
+1 BIRT
+2 DATE 1730
+1 DEAT
+2 DATE 1786
+1 FAMS @F2634@
+1 NOTE Noble (nob.) Vukassovich, also spelled Vukasović; fort commander (várkapitány) at Zeng (Senj). Husband of Antonia Aichelburg von Rothenturn; father of Katalin. Source: Tötösy de Zepetnek, Records of t
+2 CONC he Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102) and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26.
+0 @I4291@ INDI
+1 NAME Antonia /Aichelburg von Rothenturn/
+1 SEX F
+1 BIRT
+2 DATE 1740
+1 DEAT
+2 DATE 1801
+1 FAMS @F2634@
+1 NOTE Gräfin Aichelburg von Rothenturn. Wife of György Vukassovich; mother of Katalin. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102) 
+2 CONC and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26.
+0 @F2629@ FAM
+1 HUSB @I4281@
+1 WIFE @I4282@
+1 CHIL @I76@
+0 @F2630@ FAM
+1 HUSB @I4283@
+1 WIFE @I4284@
+1 CHIL @I4282@
+0 @F2631@ FAM
+1 HUSB @I4285@
+1 WIFE @I4286@
+1 CHIL @I4281@
+0 @F2632@ FAM
+1 HUSB @I4287@
+1 CHIL @I4285@
+0 @F2633@ FAM
+1 HUSB @I4288@
+1 WIFE @I4289@
+1 CHIL @I4287@
+0 @F2634@ FAM
+1 HUSB @I4290@
+1 WIFE @I4291@
+1 CHIL @I99@
 0 TRLR
