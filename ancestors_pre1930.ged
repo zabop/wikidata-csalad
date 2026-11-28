@@ -9538,9 +9538,10 @@
 2 CONC kiai magyar tanítók almanachja (1934), p. 270. In 1939 both were state teachers at Kisdobrony and were moved to Nagykapos (Kárpáti Magyar Hírlap, 17 MAY 1939; Néptanítók Lapja, 1 JAN 1940); in 1946 bo
 2 CONC th were assigned to the civil school of Hajdúhadház (school report 1946, p. 6). Death notice as a retired teacher of Hajdúhadház, aged 65: Hajdú-Bihari Napló, 3 APR 1975. Family account of his trainin
 2 CONC g and of his move from Upper Hungary after refusing the Slovak oath: Korunk 2024/10, p. 13, note 21. Of these, the newspaper and school-report items were read as search excerpts, not full pages. Born 
-2 CONC at Gálocs (Haloch), Ung county (family information). Died 26 MAR 1975; the death was registered at Debrecen on 28 MAR 1975 and the entry names his parents, István Némethy and Erzsébet Fekete, and his 
-2 CONC wife: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). A young man of the same name won table-tennis tournaments at Kassa (Košice) in February 19
-2 CONC 29 (Prágai Magyar Hirlap, 23 and 27 FEB 1929); whether this was he is not established.
+2 CONC at Gálocs (Haloch), Ung county (family information); his parents, who married on 9 FEB 1909, were living there in 1930, by which time he had left the household (1930 Czechoslovak census, household she
+2 CONC et for Gálocs (Gáloč), district of Veľké Kapušany, on Slovakiana, https://slovakiana.sk/kulturne-objekty/cair-ko16k3e (image read 28 NOV 2026)). Died 26 MAR 1975; the death was registered at Debrecen 
+2 CONC on 28 MAR 1975 and the entry names his parents, István Némethy and Erzsébet Fekete, and his wife: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read)
+2 CONC . A young man of the same name won table-tennis tournaments at Kassa (Košice) in February 1929 (Prágai Magyar Hirlap, 23 and 27 FEB 1929); whether this was he is not established.
 0 @I1@ INDI
 1 NAME Gustav Adolph Eduard (Adolf) /Negro/
 1 SEX M
@@ -47291,22 +47292,30 @@
 1 NAME István /Némethy/
 1 SEX M
 1 BIRT
-2 DATE 1884
+2 DATE 9 DEC 1884
+2 PLAC Gálocs, Ung, Hungary (now Haloch, Ukraine)
 1 DEAT
 2 DATE 1948
 1 FAMS @F2663@
-1 NOTE Father of the teacher E. N., named as such in his son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). Years from fami
-2 CONC ly information; his parents are not known.
+1 NOTE Father of the teacher E. N., named as such in his son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). Born 9 DEC 1884
+2 CONC  at Gálocs and head of a household there in 1930, with his wife Erzsébet and three younger sons born between 1919 and 1929: 1930 Czechoslovak census, household sheet for Gálocs (Gáloč), district of Ve
+2 CONC ľké Kapušany, on Slovakiana, https://slovakiana.sk/kulturne-objekty/cair-ko16k3e (image read 28 NOV 2026). Death year from family information; his parents are not known. A second Némethy household at 
+2 CONC Gálocs in the same census is headed by a widow, Julianna Némethy (b. 1872), living with her mother, a married daughter and grandchildren (https://slovakiana.sk/kulturne-objekty/cair-ko16k9r); how she 
+2 CONC was related to István is not established.
 0 @I4333@ INDI
 1 NAME Erzsébet /Fekete/
 1 SEX F
 1 BIRT
-2 DATE 1880
+2 DATE 1 MAY 1889
+2 PLAC Nagyszelmenc, Ung, Hungary (now Veľké Slemence, Slovakia)
 1 DEAT
 2 DATE 1962
 1 FAMS @F2663@
-1 NOTE Wife of István Némethy and mother of the teacher E. N., named as such in her son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image
-2 CONC  not read). Years from family information; her parents are not known.
+1 NOTE Wife of István Némethy and mother of the teacher E. N.; her maiden name comes from her son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; regi
+2 CONC ster image not read). The census sheet of her household gives her birth as 1 MAY 1889 at 'V. Slemence' (Nagyszelmenc), her marriage as 9 FEB 1909, and two figures, 6 and 2, read here as six children b
+2 CONC orn of the marriage and two of them dead by 1930, which fits the four sons known: 1930 Czechoslovak census, household sheet for Gálocs (Gáloč), district of Veľké Kapušany, on Slovakiana, https://slova
+2 CONC kiana.sk/kulturne-objekty/cair-ko16k3e (image read 28 NOV 2026). Family information gave her birth year as 1880; the census date is entered instead. Death year from family information; her parents are
+2 CONC  not known.
 0 @F2663@ FAM
 1 HUSB @I4332@
 1 WIFE @I4333@
