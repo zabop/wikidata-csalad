@@ -1796,7 +1796,11 @@
 1 DEAT
 2 DATE 1995
 1 FAMS @F2623@
-1 NOTE Surname changed (Magyarized) during his lifetime. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 NOTE Dr.; district judge and, from May 1947, tribunal judge at Sopron (Magyar Közlöny, 20 MAY 1947; Igazságügyi Közlöny, 31 MAY 1947); state notary at Sopron 1954-1972 (Rokolya G. and Bartók I., eds., Magy
+2 CONC ar közjegyzői archontológia 1858-2015, Budapest 2016, pp. 149 and 163; Igazságügyi Közlöny, 24 JUN 1972). Death notice as a retired notary and legal adviser who died in Budapest aged 82: Kisalföld, 19
+2 CONC  APR 1995. These were read as search excerpts, not full pages. He appears under his birth surname in all of them, so the surname change that Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Famil
+2 CONC y (Purdue) attaches to him seems to belong to the next generation; that work also gives his original surname in two different forms (p. 99 against p. 154 and the index). Source: Tötösy de Zepetnek, Re
+2 CONC cords of the Tötösy de Zepetnek Family (Purdue), Orssich section.
 0 @I1200@ INDI
 1 NAME Mathilde von Urach
 1 SEX F
@@ -9525,16 +9529,18 @@
 1 SEX M
 1 BIRT
 2 DATE 1909
+2 PLAC Gálocs, Ung, Hungary (now Haloch, Ukraine)
 1 DEAT
-2 DATE 1975
+2 DATE 26 MAR 1975
 1 FAMS @F2625@
 1 FAMC @F2663@
 1 NOTE Roman Catholic cantor-teacher, trained in Pozsony (Bratislava). In 1934 taught at the Roman Catholic school of Bešeňov (Zsitvabesenyő), Érsekújvár district, together with his future wife: A csehszlová
 2 CONC kiai magyar tanítók almanachja (1934), p. 270. In 1939 both were state teachers at Kisdobrony and were moved to Nagykapos (Kárpáti Magyar Hírlap, 17 MAY 1939; Néptanítók Lapja, 1 JAN 1940); in 1946 bo
 2 CONC th were assigned to the civil school of Hajdúhadház (school report 1946, p. 6). Death notice as a retired teacher of Hajdúhadház, aged 65: Hajdú-Bihari Napló, 3 APR 1975. Family account of his trainin
-2 CONC g and of his move from Upper Hungary after refusing the Slovak oath: Korunk 2024/10, p. 13, note 21. Of these, the newspaper and school-report items were read as search excerpts, not full pages. Son o
-2 CONC f István Némethy and Erzsébet Fekete (family information). Research lead, not established: a young man of the same name won table-tennis tournaments at Kassa (Košice) in February 1929 (Prágai Magyar H
-2 CONC irlap, 23 and 27 FEB 1929), which may show where the family lived.
+2 CONC g and of his move from Upper Hungary after refusing the Slovak oath: Korunk 2024/10, p. 13, note 21. Of these, the newspaper and school-report items were read as search excerpts, not full pages. Born 
+2 CONC at Gálocs (Haloch), Ung county (family information). Died 26 MAR 1975; the death was registered at Debrecen on 28 MAR 1975 and the entry names his parents, István Némethy and Erzsébet Fekete, and his 
+2 CONC wife: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). A young man of the same name won table-tennis tournaments at Kassa (Košice) in February 19
+2 CONC 29 (Prágai Magyar Hirlap, 23 and 27 FEB 1929); whether this was he is not established.
 0 @I1@ INDI
 1 NAME Gustav Adolph Eduard (Adolf) /Negro/
 1 SEX M
@@ -32785,8 +32791,15 @@
 0 @I50@ INDI
 1 NAME János /Pálovich/
 1 SEX M
+1 BIRT
+2 DATE ABT 1843
+1 DEAT
+2 DATE 21 OCT 1908
+2 PLAC Budapest, Hungary
 1 FAMS @F12@
-1 NOTE Land-registry official, Sopron. Source: 1885 baptism of son.
+1 FAMC @F2666@
+1 NOTE Land-registry official, Sopron. Source: 1885 baptism of son. Died in Budapest on 21 OCT 1908; the death entry gives his birth year as 1843, his parents as József Pálovich and Erzsébet Pandur and his w
+2 CONC ife as Gizella Mészáros: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read).
 0 @I510@ INDI
 1 NAME Conde Osorio Martinez Osorio
 1 SEX M
@@ -34230,7 +34243,8 @@
 2 DATE 1958
 1 FAMS @F13@
 1 FAMC @F14@
-1 NOTE Dr. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 NOTE Dr. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section. Married Mária Pinterits in Budapest, registered 14 NOV 1922, under the full name Vilmos István Alfré
+2 CONC d Miksa Laehne: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read).
 0 @I690@ INDI
 1 NAME NN
 1 SEX F
@@ -35732,10 +35746,14 @@
 1 SEX F
 1 BIRT
 2 DATE 1895
+2 PLAC Sopron (Szent-György parish), Hungary
 1 DEAT
 2 DATE 1972
 1 FAMS @F13@
-1 NOTE Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 FAMC @F2667@
+1 NOTE Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section. Baptised in 1895 at Sopron (Szent-György): Hungary, Catholic Church Records, 1636-1895 (FamilySearch ind
+2 CONC ex, seen 28 NOV 2026; register image not read). Married Vilmos Laehne in Budapest, registered 14 NOV 1922: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image 
+2 CONC not read). Both entries name her parents as Károly Pinterits and Mária Pinterits.
 0 @I880@ INDI
 1 NAME Bérenguer I, Viscount of Millau
 1 SEX M
@@ -47277,7 +47295,8 @@
 1 DEAT
 2 DATE 1948
 1 FAMS @F2663@
-1 NOTE Father of the teacher E. N. Name and years from family information; his parents are not known.
+1 NOTE Father of the teacher E. N., named as such in his son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). Years from fami
+2 CONC ly information; his parents are not known.
 0 @I4333@ INDI
 1 NAME Erzsébet /Fekete/
 1 SEX F
@@ -47286,7 +47305,8 @@
 1 DEAT
 2 DATE 1962
 1 FAMS @F2663@
-1 NOTE Wife of István Némethy and mother of the teacher E. N. Name and years from family information; her parents are not known.
+1 NOTE Wife of István Némethy and mother of the teacher E. N., named as such in her son's 1975 death registration: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image
+2 CONC  not read). Years from family information; her parents are not known.
 0 @F2663@ FAM
 1 HUSB @I4332@
 1 WIFE @I4333@
@@ -47322,4 +47342,37 @@
 0 @F2665@ FAM
 1 HUSB @I4336@
 1 CHIL @I4318@
+0 @I4337@ INDI
+1 NAME József /Pálovich/
+1 SEX M
+1 FAMS @F2666@
+1 NOTE Father of János Pálovich (d. 1908), named in his son's death entry: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). Nothing further is known of 
+2 CONC him.
+0 @I4338@ INDI
+1 NAME Erzsébet /Pandur/
+1 SEX F
+1 FAMS @F2666@
+1 NOTE Mother of János Pálovich (d. 1908), named in her son's death entry: Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read). Nothing further is known of 
+2 CONC her.
+0 @I4339@ INDI
+1 NAME Károly /Pinterits/
+1 SEX M
+1 FAMS @F2667@
+1 NOTE Father of Mária Pinterits (b. 1895), named in her 1895 baptism at Sopron (Hungary, Catholic Church Records, 1636-1895 (FamilySearch index, seen 28 NOV 2026; register image not read)) and in her 1922 m
+2 CONC arriage entry (Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read)).
+0 @I4340@ INDI
+1 NAME Mária
+1 SEX F
+1 FAMS @F2667@
+1 NOTE Mother of Mária Pinterits (b. 1895). Both her daughter's 1895 baptism (Hungary, Catholic Church Records, 1636-1895 (FamilySearch index, seen 28 NOV 2026; register image not read)) and her 1922 marriag
+2 CONC e entry (Hungary, Civil Registration, 1895-1980 (FamilySearch index, seen 28 NOV 2026; register image not read)) index her as 'Pinterits Mária'; whether Pinterits was her maiden name or only her marri
+2 CONC ed name cannot be told from the index, so no surname is entered.
+0 @F2666@ FAM
+1 HUSB @I4337@
+1 WIFE @I4338@
+1 CHIL @I50@
+0 @F2667@ FAM
+1 HUSB @I4339@
+1 WIFE @I4340@
+1 CHIL @I87@
 0 TRLR
