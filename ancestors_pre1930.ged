@@ -3557,7 +3557,7 @@
 2 DATE 1 MAR 1723
 1 FAMS @F2615@
 1 FAMC @F2617@
-1 NOTE Baron Bernát Orsich, husband of Anna Patachich: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 110; unnamed in the Orsich table (vol. 8), which shows a son of Antal as father of Kristóf. Sour
+1 NOTE Baron Bernát Orsich, husband of Anna Patachich: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 140; unnamed in the Orsich table (vol. 8), which shows a son of Antal as father of Kristóf. Sour
 2 CONC ce: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
 0 @I1400@ INDI
 1 NAME Mathilde
@@ -7508,7 +7508,7 @@
 1 BIRT
 2 DATE 1670
 1 FAMS @F2616@
-1 NOTE Nádasdi Darabos. Tötösy gives her first name as Ilona; Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 110 gives Anna. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Pur
+1 NOTE Nádasdi Darabos. Tötösy gives her first name as Ilona; Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 140 gives Anna. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Pur
 2 CONC due), Orssich section.
 0 @I1800@ INDI
 1 NAME Bruno Ier de Harcourt
@@ -32258,11 +32258,17 @@
 0 @I448@ INDI
 1 NAME Laszlo, Baron Keglevich de Buzin
 1 SEX M
+1 BIRT
+2 DATE 1627
 1 DEAT
 2 DATE 1665
 1 FAMS @F32@
+1 FAMC @F2648@
 1 REFN Q107305161
-1 NOTE Source: Wikidata Q107305161 (https://www.wikidata.org/wiki/Q107305161); medieval links not checked against primary sources.
+1 NOTE Source: Wikidata Q107305161 (https://www.wikidata.org/wiki/Q107305161); medieval links not checked against primary sources. Ladislav Keglević (1627-1665), supreme captain of Egerszeg, royal chamberlai
+2 CONC n 1655. Son of Petar Keglević (1603-1665) and Margit Geréczy; husband of Rozina Rattkay: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr
+2 CONC /clanak/keglevic ('Petar je imao ... sinove Ivana (1634-1654), pavlina u Lepoglavi, i Ladislava (1627-1665)'); Nagy Iván, Magyarország családai, vol. 6, Keglevich, pp. 152 and 157 (mother Geréczy Marg
+2 CONC it).
 0 @I449@ INDI
 1 NAME Rosina Rattkay de Nagy-Tabor
 1 SEX F
@@ -32517,7 +32523,11 @@
 1 DEAT
 2 DATE 1728
 1 FAMS @F2616@
-1 NOTE János (IV) Patachich, living 1702: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 110. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssich section.
+1 FAMC @F2635@
+1 NOTE János (IV) Patachich, living 1702: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 140. Son of Péter Patachich (Nagy Iván's II. Péter, living 1659) and Anna Cholnich: same page ('II. Péter, ki
+2 CONC  1659-ben élt, és kinek feleségül ebolgi Cholnich Annától következő magzatai születtek: u. m. 1. Ádám, 2. I. Pál, 3. IV. János ...'); Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža, onli
+2 CONC ne), s.v. Patačić, https://www.enciklopedija.hr/clanak/patacic (sons of Petar IV: Adam Antun, Pavao I and Ivan IV). Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Orssi
+2 CONC ch section.
 0 @I480@ INDI
 1 NAME David Zólyomi de Albis
 1 SEX M
@@ -35065,7 +35075,10 @@
 1 DEAT
 2 DATE 1738
 1 FAMS @F31@
-1 NOTE Wife of Péter (VI) Keglevich, vice-ban and count of Pozsega (count 1708). Sources: Nagy Iván, Magyarország családai, vol. 6, Keglevich; Wikipedia, Péter Keglevich.
+1 FAMC @F2642@
+1 NOTE Wife of Péter (VI) Keglevich, vice-ban and count of Pozsega (count 1708). Sources: Nagy Iván, Magyarország családai, vol. 6, Keglevich; Wikipedia, Péter Keglevich. Daughter of Count István Orehóczy: N
+2 CONC agy Iván, Magyarország családai, vol. 8, Orehóczy, p. 259 (family table): 'Johanna 1733. (gr. Keglevich Péter)' under 'István gróf'. Married about 1692: Hrvatski biografski leksikon (Leksikografski za
+2 CONC vod Miroslav Krleža, online), s.v. Keglević, Petar (banski namjesnik), https://hbl.lzmk.hr/clanak/keglevic-petar-banski-namjesnik.
 0 @I7@ INDI
 1 NAME Antal /Orssich/
 1 SEX M
@@ -35416,7 +35429,7 @@
 2 DATE 1733
 1 FAMS @F2615@
 1 FAMC @F2616@
-1 NOTE Countess Zajezdai Patachich; died Zagreb. Daughter of János (IV) Patachich and a Darabos wife; wife of Baron Bernát Orsich: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 110 ('IV. Jánosnak (
+1 NOTE Countess Zajezdai Patachich; died Zagreb. Daughter of János (IV) Patachich and a Darabos wife; wife of Baron Bernát Orsich: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 140 ('IV. Jánosnak (
 2 CONC 1702-ben) neje Darabos Anna volt, ettől két leánya maradt: Anna b. Orsich Bernátné, és Petronella Bedekovich Menyhértné'). Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue)
 2 CONC , Orssich section.
 0 @I841@ INDI
@@ -46758,7 +46771,8 @@
 2 DATE 1712
 1 FAMS @F2631@
 1 NOTE Countess (gróf) Konszchinai Konszky. Wife of György Kanotay; mother of Ferenc, whose birth Tötösy estimates as 1729/30. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), K
-2 CONC anotay de Kanota section (6.7, p. 102; version 2026.02.26).
+2 CONC anotay de Kanota section (6.7, p. 102; version 2026.02.26). Caution: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Konjski, https://hbl.lzmk.hr/clanak/konjski, reco
+2 CONC rds the Konjski (Konszky) de Konjšćina family as extinct in the male line with Mihovil the younger, dead by 1652, so a Countess Konszky born in 1712 is not accounted for there.
 0 @I4287@ INDI
 1 NAME Péter /Kanotay/
 1 SEX M
@@ -46792,7 +46806,9 @@
 2 DATE 1786
 1 FAMS @F2634@
 1 NOTE Noble (nob.) Vukassovich, also spelled Vukasović; fort commander (várkapitány) at Zeng (Senj). Husband of Antonia Aichelburg von Rothenturn; father of Katalin. Source: Tötösy de Zepetnek, Records of t
-2 CONC he Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102) and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26.
+2 CONC he Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102) and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26. Research lead, not a link: the Vukasović were nobles of
+2 CONC  Senj, ennobled in 1667 and knighted in 1714 (Petar, Juraj, Filip, Anton and Vinko): E. Ljubović, 'Senjski uskoci i plemići Vukasovići i njihovi grbovi', Senjski zbornik 33 (2006), 63-78, https://hrca
+2 CONC k.srce.hr/clanak/27428. The article does not name him.
 0 @I4291@ INDI
 1 NAME Antonia /Aichelburg von Rothenturn/
 1 SEX F
@@ -46802,7 +46818,9 @@
 2 DATE 1801
 1 FAMS @F2634@
 1 NOTE Gräfin Aichelburg von Rothenturn. Wife of György Vukassovich; mother of Katalin. Source: Tötösy de Zepetnek, Records of the Tötösy de Zepetnek Family (Purdue), Kanotay de Kanota section (6.7, p. 102) 
-2 CONC and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26.
+2 CONC and Sombor de Nagyatak section (6.8, p. 104), version 2026.02.26. Research lead, not a link: a branch of the Aichelburgs lived in Senj from the mid-16th century until the 19th: Hrvatski biografski lek
+2 CONC sikon (Leksikografski zavod Miroslav Krleža, online), s.v. Aichelburg, https://hbl.lzmk.hr/clanak/aichelburg; W. Aichelburg, 'Aichelburzi u Senju', Senjski zbornik 22 (1995), 255-266, https://hrcak.sr
+2 CONC ce.hr/file/108161 (family tree kept in the Senj City Museum). Neither names her.
 0 @F2629@ FAM
 1 HUSB @I4281@
 1 WIFE @I4282@
@@ -46826,4 +46844,400 @@
 1 HUSB @I4290@
 1 WIFE @I4291@
 1 CHIL @I99@
+0 @I4292@ INDI
+1 NAME Péter (Petar) /Patačić/
+1 SEX M
+1 FAMS @F2635@
+1 FAMC @F2636@
+1 NOTE Zajezdai Patachich; Nagy Iván's II. Péter, living 1659, the Croatian Encyclopedia's Petar IV. Son of Boldizsár Patachich and Margit Babonosich; by his wife Anna Cholnich father of Ádám, Pál, János (Iv
+2 CONC an IV), Péter and Anna. Sources: Nagy Iván, Magyarország családai, vol. 9, Patachich, pp. 139-140; Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Patačić, https://www.enci
+2 CONC klopedija.hr/clanak/patacic (sons of Petar IV: Adam Antun, Pavao I and Ivan IV, with whose deaths the elder branch died out).
+0 @I4293@ INDI
+1 NAME Anna /Cholnich/
+1 SEX F
+1 FAMS @F2635@
+1 NOTE Wife of Péter Patachich and mother of his children; Nagy Iván prints her name as 'ebolgi Cholnich Anna'. Source: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 140.
+0 @I4294@ INDI
+1 NAME Boldizsár (Baltazar) /Patačić/
+1 SEX M
+1 DEAT
+2 DATE 1616
+1 FAMS @F2636@
+1 FAMC @F2637@
+1 NOTE Zajezdai Patachich (Baltazar I); continued the family line; died 1616. Son of Péter Patachich (d. 1566) by his second wife Anna Herkfy; by Margit Babonosich father of Péter, János, István, Mózes, Györ
+2 CONC gy, László and Anna. Sources: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139 ('Ettől fia I. Boldizsár, a kinek nejétől Babonosich máskép Benvenuti Margittól gyermekei: II. Péter ...'); Hr
+2 CONC vatska enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Patačić, https://www.enciklopedija.hr/clanak/patacic (death year; son of Petar I).
+0 @I4295@ INDI
+1 NAME Margit /Babonosich/
+1 SEX F
+1 FAMS @F2636@
+1 NOTE Babonosich, also called Benvenuti ('Babonosich máskép Benvenuti Margit'); wife of Boldizsár Patachich and mother of his children. Source: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139.
+0 @I4296@ INDI
+1 NAME Péter (Petar) /Patačić/
+1 SEX M
+1 DEAT
+2 DATE 1566
+1 FAMS @F2637@
+1 FAMC @F2638@
+1 NOTE Zajezdai Patachich (Petar I); distinguished himself in 1556 and fell as a cavalry captain in the defence of Szigetvár in 1566. Married first Anna Geréczi, second Anna Herkfy, the mother of his son Bol
+2 CONC dizsár. Son of Miklós (Nikola) Patachich. Sources: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139; Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Patačić, htt
+2 CONC ps://www.enciklopedija.hr/clanak/patacic (Nikola's sons Petar I, d. 1566, and Ivan I, d. 1595).
+0 @I4297@ INDI
+1 NAME Anna /Herkfy/
+1 SEX F
+1 FAMS @F2637@
+1 NOTE Second wife of Péter Patachich (d. 1566) and mother of Boldizsár ('Első neje Geréczi Anna, második Herkfi Anna. Ettől fia I. Boldizsár'). Source: Nagy Iván, Magyarország családai, vol. 9, Patachich, p
+2 CONC . 139.
+0 @I4298@ INDI
+1 NAME Miklós (Nikola) /Patačić/
+1 SEX M
+1 FAMS @F2638@
+1 FAMC @F2640@
+1 NOTE Zarándi, later zajezdai Patachich. Lost his Hungarian and Slavonian estates after Mohács and moved to Croatia (in 1520 according to the Croatian Encyclopedia); obtained Zajezda (Varaždin county) in 15
+2 CONC 36 through his marriage to Katalin Herkfy. Son of István (Stjepan) Patachich; father of Péter, Miklós, János and Erzsébet. Sources: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139; Hrvatsk
+2 CONC a enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Patačić, https://www.enciklopedija.hr/clanak/patacic.
+0 @I4299@ INDI
+1 NAME Katalin /Herkfy/
+1 SEX F
+1 FAMS @F2638@
+1 FAMC @F2639@
+1 NOTE Daughter of György Herkfy of Zajezda; wife of Miklós Patachich, to whom she brought Zajezda (1536). Nagy Iván names no other wife of Miklós when listing his four children. Source: Nagy Iván, Magyarors
+2 CONC zág családai, vol. 9, Patachich, p. 139.
+0 @I4300@ INDI
+1 NAME György /Herkfy/
+1 SEX M
+1 FAMS @F2639@
+1 NOTE Zajezdai Herkfy; with István Herkfy had his ancestral arms confirmed by King Vladislaus II in 1507. Father of Katalin. Source: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139.
+0 @I4301@ INDI
+1 NAME István (Stjepan) /Patačić/
+1 SEX M
+1 FAMS @F2640@
+1 FAMC @F2641@
+1 NOTE Patachich Horváth de Zaránd; received estates in Zaránd, Csanád, Arad, Temes and Békés counties from Queen Beatrix in 1490 (Nagy Iván); the Croatian Encyclopedia has King Matthias Corvinus give him Za
+2 CONC ránd. Son of Bartol (Bertalan); father of Miklós. Sources: Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139; Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Pata
+2 CONC čić, https://www.enciklopedija.hr/clanak/patacic.
+0 @I4302@ INDI
+1 NAME Bartol (Bertalan) /Patačić/
+1 SEX M
+1 FAMS @F2641@
+1 NOTE First known member of the family, mentioned in 1440 in Požega county (Croatian Encyclopedia); Nagy Iván places him about 1400. Father of István (Stjepan). Sources: Hrvatska enciklopedija (Leksikografs
+2 CONC ki zavod Miroslav Krleža, online), s.v. Patačić, https://www.enciklopedija.hr/clanak/patacic; Nagy Iván, Magyarország családai, vol. 9, Patachich, p. 139.
+0 @F2635@ FAM
+1 HUSB @I4292@
+1 WIFE @I4293@
+1 CHIL @I47@
+0 @F2636@ FAM
+1 HUSB @I4294@
+1 WIFE @I4295@
+1 CHIL @I4292@
+0 @F2637@ FAM
+1 HUSB @I4296@
+1 WIFE @I4297@
+1 CHIL @I4294@
+0 @F2638@ FAM
+1 HUSB @I4298@
+1 WIFE @I4299@
+1 CHIL @I4296@
+0 @F2639@ FAM
+1 HUSB @I4300@
+1 CHIL @I4299@
+0 @F2640@ FAM
+1 HUSB @I4301@
+1 CHIL @I4298@
+0 @F2641@ FAM
+1 HUSB @I4302@
+1 CHIL @I4301@
+0 @I4303@ INDI
+1 NAME István (Stjepan) /Orehóczy/
+1 SEX M
+1 FAMS @F2642@
+1 FAMC @F2643@
+1 NOTE Orehóczy (Orehovečki); created count (in 1690 according to the Croatian Encyclopedia). Son of Gáspár Orehóczy, vice-ban, and Márta Rattkay; father of Johanna, wife of Count Péter Keglevich, and of Sza
+2 CONC niszló (Stanislav), with whom the male line died out in the 1730s. Sources: Nagy Iván, Magyarország családai, vol. 8, Orehóczy, p. 259 (family table); Hrvatska enciklopedija (Leksikografski zavod Miro
+2 CONC slav Krleža, online), s.v. Orehovečki, https://www.enciklopedija.hr/clanak/orehovecki. Johanna's mother is not named. A Barbara Keglević, daughter of Žigmund (d. 1662), was the wife of a Stjepan Oreho
+2 CONC večki (Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 152); wh
+2 CONC ether she was Johanna's mother is not stated.
+0 @I4304@ INDI
+1 NAME Gáspár (Gašpar) /Orehóczy/
+1 SEX M
+1 FAMS @F2643@
+1 FAMC @F2644@
+1 NOTE Vice-ban of Croatia 1647-1659 (Nagy Iván; 1647-70 in the Croatian Encyclopedia) and county head of Zagreb and Križevci. Son of Ferenc (Franjo) Orehóczy and Margit Alapy; husband of Márta Rattkay; fath
+2 CONC er of Boldizsár and István. Sources: Nagy Iván, Magyarország családai, vol. 8, Orehóczy, p. 259 (family table); Hrvatska enciklopedija (Leksikografski zavod Miroslav Krleža, online), s.v. Orehovečki, 
+2 CONC https://www.enciklopedija.hr/clanak/orehovecki.
+0 @I4305@ INDI
+1 NAME Márta /Rattkay/
+1 SEX F
+1 FAMS @F2643@
+1 NOTE Wife of Gáspár Orehóczy, vice-ban (Nagy Iván, Magyarország családai, vol. 8, Orehóczy, p. 259 (family table)). Nagy Iván, Magyarország családai, vol. 9, Rattkay, pp. 658-659, makes her a daughter of J
+2 CONC ános Rattkay and Anna Konszky, but that family table is chronologically unreliable (it places Rozina Rattkay, who had a son in 1661, as a grandniece of Márta), so her parents are not entered here.
+0 @I4306@ INDI
+1 NAME Ferenc (Franjo) /Orehóczy/
+1 SEX M
+1 FAMS @F2644@
+1 NOTE Owner of Veliki and Mali Kalnik, Guščerovec and other estates in Križevci county; fought under Zrínyi in 1621 and 1627. Husband of Margit Alapy (Margareta Alapić), with whom he was awarded half of Vel
+2 CONC iki Kalnik in 1608; father of Gáspár and Ferenc. Nagy Iván gives his father only as 'Orehóczy N.'. Sources: Nagy Iván, Magyarország családai, vol. 8, Orehóczy, p. 259 (family table); Hrvatska enciklop
+2 CONC edija (Leksikografski zavod Miroslav Krleža, online), s.v. Orehovečki, https://www.enciklopedija.hr/clanak/orehovecki; Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v.
+2 CONC  Alapić, https://hbl.lzmk.hr/clanak/alapic.
+0 @I4307@ INDI
+1 NAME Margit (Margareta) /Alapy/
+1 SEX F
+1 FAMS @F2644@
+1 FAMC @F2645@
+1 NOTE Nagy-kemléki Alapy (Alapić); sister of Gašpar Alapić, ban, and of Nikola, with whom the male line died out in 1585; wife of Ferenc Orehóczy; alive 1608. Daughter of Ivan Alapić (d. 1567). Sources: Hrv
+2 CONC atski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Alapić, https://hbl.lzmk.hr/clanak/alapic (the sisters Barbara, widow of ban Petar Erdődy, and Margareta, wife of Franjo 
+2 CONC Orehoczy); Nagy Iván, Magyarország családai, vol. 1, Alapy. Her mother is not entered: Nagy Iván makes her a daughter of Ivan's wife Margit Zrínyi, sister of Nikola Šubić Zrinski, but the lexicon reco
+2 CONC rds a second wife, Elizabeta Frankapan, without assigning the children.
+0 @I4308@ INDI
+1 NAME Ivan (János) /Alapy/
+1 SEX M
+1 DEAT
+2 DATE 1567
+1 FAMS @F2645@
+1 FAMC @F2646@
+1 NOTE Alapić de Nagy-Kemlék (Veliki Kalnik); captain of the kingdom and military commander; baron 1555; died 1567. Married first Margareta Zrinska, sister of Nikola Zrinski, second Elizabeta, daughter of Vu
+2 CONC k Frankapan. Son of Baltazar Alapić. Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Alapić, Ivan, https://hbl.lzmk.hr/clanak/alapic-ivan, and s.v. Alapić.
+0 @I4309@ INDI
+1 NAME Baltazar (Boldizsár) /Alapy/
+1 SEX M
+1 DEAT
+2 DATE 1520
+1 FAMS @F2646@
+1 FAMC @F2647@
+1 NOTE Vice-ban of Slavonia 1497-1518 and ban of Jajce 1508-1511; died 1520. Son of Ivan; married first Katarina of Zagreb, second Barbara Schweinspeck; had three sons, Juraj, Ivan and Urban (their mothers a
+2 CONC re not stated). Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Alapić, Baltazar, https://hbl.lzmk.hr/clanak/alapic-baltazar.
+0 @I4310@ INDI
+1 NAME Ivan /Alapy/
+1 SEX M
+1 FAMS @F2647@
+1 NOTE Father of Baltazar Alapić ('Sin je Ivana'); nothing further is stated. Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Alapić, Baltazar, https://hbl.lzmk.hr/c
+2 CONC lanak/alapic-baltazar.
+0 @F2642@ FAM
+1 HUSB @I4303@
+1 CHIL @I79@
+0 @F2643@ FAM
+1 HUSB @I4304@
+1 WIFE @I4305@
+1 CHIL @I4303@
+0 @F2644@ FAM
+1 HUSB @I4306@
+1 WIFE @I4307@
+1 CHIL @I4304@
+0 @F2645@ FAM
+1 HUSB @I4308@
+1 CHIL @I4307@
+0 @F2646@ FAM
+1 HUSB @I4309@
+1 CHIL @I4308@
+0 @F2647@ FAM
+1 HUSB @I4310@
+1 CHIL @I4309@
+0 @I4311@ INDI
+1 NAME Petar (Péter) /Keglevich/
+1 SEX M
+1 BIRT
+2 DATE 23 JAN 1603
+1 DEAT
+2 DATE 1665
+1 FAMS @F2648@
+1 FAMC @F2649@
+1 NOTE Keglević de Bužim (Nagy Iván's IV. Péter); military commander and chronicler, founder of the Croatian branch of the family; born 23 JAN 1603, died 1665, probably at Lobor. Son of Juraj Keglević and Ka
+2 CONC tarina Istvánffy; by Margit Geréczy father of Ivan (1634-1654, a Pauline) and Ladislav (1627-1665). Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević,
+2 CONC  Petar (vojskovođa i ljetopisac), https://hbl.lzmk.hr/clanak/keglevic-petar-vojskovodja, and s.v. Keglević; Nagy Iván, Magyarország családai, vol. 6, Keglevich, pp. 152 and 157.
+0 @I4312@ INDI
+1 NAME Margit /Geréczy/
+1 SEX F
+1 FAMS @F2648@
+1 NOTE Wife of Péter Keglevich and mother of László ('Nejétől Geréczy Margittól született több gyermekei közül IV. János pálos barát volt. I. László pedig ...'). Source: Nagy Iván, Magyarország családai, vol
+2 CONC . 6, Keglevich, p. 157.
+0 @I4313@ INDI
+1 NAME Juraj (György) /Keglevich/
+1 SEX M
+1 DEAT
+2 DATE 1621
+1 FAMS @F2649@
+1 FAMC @F2650@
+1 NOTE Vice-ban and county head of Zagreb and Križevci 1598-99; supreme captain of Veszprém 1610-14; commander of the Croatian army 1620; died 1621. Son of Šimun Keglević and Magdalena Petheő de Gerse; marri
+2 CONC ed Katarina Istvánffy in 1599; father of Nikola (1600-1642), Petar, Žigmund and Stjepan. Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hb
+2 CONC l.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, pp. 152 and 157 (III. György).
+0 @I4314@ INDI
+1 NAME Katalin (Katarina) /Istvánffy/
+1 SEX F
+1 FAMS @F2649@
+1 FAMC @F2657@
+1 NOTE Daughter of the historian Miklós Istvánffy and Erzsébet Both; married Juraj (György) Keglevich in 1599. Sources: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-260 ('Leányai Éva Draskovi
+2 CONC ch Jánoshoz, Orsolya lipcsei Dóczy Jánoshoz, Katalin Keglevich Györgyhöz mentek nőül'); Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/
+2 CONC clanak/keglevic.
+0 @I4315@ INDI
+1 NAME Šimun (Simon) /Keglevich/
+1 SEX M
+1 DEAT
+2 DATE 1578
+1 FAMS @F2650@
+1 FAMC @F2651@
+1 NOTE Captain of the ban's troops in 1569; candidate for ban in 1573 and 1574; the only one of his brothers to continue the line; died 1578 and was buried at Pregrada, where his widow Magdalena Petheő de Ge
+2 CONC rse raised his monument. Son of ban Petar Keglević. Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván,
+2 CONC  Magyarország családai, vol. 6, Keglevich, pp. 152 and 156 (III. Simon).
+0 @I4316@ INDI
+1 NAME Magdolna (Magdalena) /Pethő/
+1 SEX F
+1 FAMS @F2650@
+1 NOTE Gersei Pethő (Petheő de Gerse); wife and widow of Šimun Keglević; mother of Ana, Ivan, Petar, Juraj and Franjo. Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.
+2 CONC v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 156.
+0 @I4317@ INDI
+1 NAME Petar (Péter) /Keglevich/
+1 SEX M
+1 DEAT
+2 DATE ABT 1554
+1 FAMS @F2651@
+1 FAMC @F2652@
+1 NOTE Keglević de Bužim; ban of Croatia, Slavonia and Dalmatia; captain of the cavalry of Jajce and ban of Jajce 1521-22; died 1554 or 1555; his tomb is at Pregrada. Father of eight sons, among them Šimun (
+2 CONC d. 1578). The lexicon makes him a son of Ivan, following I. Jurković; older literature, including Nagy Iván, identified him with Ivan's brother Petar, son of Šimun. Sources: Hrvatski biografski leksik
+2 CONC on (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, Petar (ban), https://hbl.lzmk.hr/clanak/keglevic-petar-ban, and s.v. Keglević; Nagy Iván, Magyarország családai, vol. 6, Keglevich, pp
+2 CONC . 152-156 (II. Péter).
+0 @I4318@ INDI
+1 NAME Barbara
+1 SEX F
+1 FAMS @F2651@
+1 NOTE Wife of ban Petar Keglević, mentioned until 1554. Nagy Iván calls her Borbála Stresemley and names her as the mother of his sons, among them Simon; the lexicon notes that Ivan Tumpić of Zičan was call
+2 CONC ed Keglević's brother-in-law in 1535. Sources: Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 156; Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, 
+2 CONC Petar (ban), https://hbl.lzmk.hr/clanak/keglevic-petar-ban.
+0 @I4319@ INDI
+1 NAME Ivan (János) /Keglevich/
+1 SEX M
+1 FAMS @F2652@
+1 FAMC @F2653@
+1 NOTE Mentioned 1486-1510; acquired Bužim and Ostrovica in 1494 from Juraj Mikuličić, husband of his sister Jelena. Son of Šimun the younger; father of ban Petar according to the lexicon (see the note on Pe
+2 CONC tar). Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic.
+0 @I4320@ INDI
+1 NAME Šimun (Simon) /Keglevich/
+1 SEX M
+1 FAMS @F2653@
+1 FAMC @F2654@
+1 NOTE Šimun the younger, mentioned 1444-1494; son of Šimun and Klara; father of Ivan, Petar and Jelena. Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, ht
+2 CONC tps://hbl.lzmk.hr/clanak/keglevic.
+0 @I4321@ INDI
+1 NAME Šimun (Simon) /Keglevich/
+1 SEX M
+1 FAMS @F2654@
+1 FAMC @F2655@
+1 NOTE Šimun the elder; with his father Stjepan and brother Nenad won a suit at Knin in 1435; dead by 1444, when the disputed estates were adjudged to his widow Klara and their son Šimun. Source: Hrvatski bi
+2 CONC ografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic.
+0 @I4322@ INDI
+1 NAME Klara
+1 SEX F
+1 FAMS @F2654@
+1 NOTE Widow of Šimun Keglević in 1444; mother of Šimun the younger. Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic.
+0 @I4323@ INDI
+1 NAME Stjepan (István) /Keglevich/
+1 SEX M
+1 FAMS @F2655@
+1 FAMC @F2656@
+1 NOTE Son of Kegalj; in the sources from 1396 to 1436; father of Šimun and Nenad. Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clan
+2 CONC ak/keglevic.
+0 @I4324@ INDI
+1 NAME Kegalj
+1 SEX M
+1 FAMS @F2656@
+1 FAMC @F2659@
+1 NOTE Of the Prkalj (Perkal) kindred; the Keglević family takes its name from him. Mentioned in 1358 with his brother Martin, and in 1365. Son of Petar and grandson of Budislav; father of Stjepan. Sources: 
+2 CONC Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 152 (Kegel, 135
+2 CONC 8).
+0 @I4325@ INDI
+1 NAME Petar
+1 SEX M
+1 FAMS @F2659@
+1 FAMC @F2660@
+1 NOTE Of the Prkalj kindred; recorded with Budislav in 1322 in a dispute over land between Krneza and Krbavaclug. Son of Budislav; father of Kegalj. Source: Hrvatski biografski leksikon (Leksikografski zavo
+2 CONC d Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic.
+0 @I4326@ INDI
+1 NAME Budislav
+1 SEX M
+1 FAMS @F2660@
+1 NOTE Of the Prkalj kindred; recorded in 1322; grandfather of Kegalj. Source: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, https://hbl.lzmk.hr/clanak/keglevic.
+0 @I4327@ INDI
+1 NAME Miklós /Istvánffy/
+1 SEX M
+1 DEAT
+2 DATE 1615
+1 FAMS @F2657@
+1 FAMC @F2658@
+1 NOTE Historian and vice-palatine (alnádor); died 1615 and was buried at Vinica. Married Erzsébet Both de Bajna, with whom he lived 35 years; their son Pál died young; daughters Éva (Mrs János Draskovich), 
+2 CONC Orsolya (Mrs János Dóczy de Lipcse) and Katalin (Mrs György Keglevich). Son of Pál Istvánffy; Nagy Iván names Pál's two wives, Hedvig Gyulay and Erzsébet Garai, without saying which was Miklós's mothe
+2 CONC r. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-260.
+0 @I4328@ INDI
+1 NAME Erzsébet /Both/
+1 SEX F
+1 FAMS @F2657@
+1 NOTE Bajnai Both; wife of Miklós Istvánffy for 35 years and mother of his children. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-260.
+0 @I4329@ INDI
+1 NAME Pál /Istvánffy/
+1 SEX M
+1 FAMS @F2658@
+1 FAMC @F2661@
+1 NOTE Vice-governor (alispán) of Baranya county; captured by the Turks near Mohács in 1532 and ransomed; royal councillor and envoy to György Martinuzzi in 1549; died soon after 1552. Married first Hedvig G
+2 CONC yulay, second Erzsébet Garai; five children: János, István, Miklós, Kata and Zsófia. Son of István Istvánffy. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-259.
+0 @I4330@ INDI
+1 NAME István /Istvánffy/
+1 SEX M
+1 FAMS @F2661@
+1 FAMC @F2662@
+1 NOTE Fought against the Poles at Boroszló (Wrocław) in 1474; envoy of Baranya county at the Rákos diet of 1505; appointed tutor of King Vladislaus II's children in 1508. Son of János; father of Pál. Source
+2 CONC : Nagy Iván, Magyarország családai, vol. 5, Istvánffy, p. 258.
+0 @I4331@ INDI
+1 NAME János /Istvánffy/
+1 SEX M
+1 FAMS @F2662@
+1 NOTE Heads Nagy Iván's Istvánffy family table, dated 1480; father of István. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, p. 258.
+0 @F2648@ FAM
+1 HUSB @I4311@
+1 WIFE @I4312@
+1 CHIL @I448@
+0 @F2649@ FAM
+1 HUSB @I4313@
+1 WIFE @I4314@
+1 CHIL @I4311@
+0 @F2650@ FAM
+1 HUSB @I4315@
+1 WIFE @I4316@
+1 CHIL @I4313@
+0 @F2651@ FAM
+1 HUSB @I4317@
+1 WIFE @I4318@
+1 CHIL @I4315@
+0 @F2652@ FAM
+1 HUSB @I4319@
+1 CHIL @I4317@
+0 @F2653@ FAM
+1 HUSB @I4320@
+1 CHIL @I4319@
+0 @F2654@ FAM
+1 HUSB @I4321@
+1 WIFE @I4322@
+1 CHIL @I4320@
+0 @F2655@ FAM
+1 HUSB @I4323@
+1 CHIL @I4321@
+0 @F2656@ FAM
+1 HUSB @I4324@
+1 CHIL @I4323@
+0 @F2657@ FAM
+1 HUSB @I4327@
+1 WIFE @I4328@
+1 CHIL @I4314@
+0 @F2658@ FAM
+1 HUSB @I4329@
+1 CHIL @I4327@
+0 @F2659@ FAM
+1 HUSB @I4325@
+1 CHIL @I4324@
+0 @F2660@ FAM
+1 HUSB @I4326@
+1 CHIL @I4325@
+0 @F2661@ FAM
+1 HUSB @I4330@
+1 CHIL @I4329@
+0 @F2662@ FAM
+1 HUSB @I4331@
+1 CHIL @I4330@
 0 TRLR
