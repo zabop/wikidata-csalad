@@ -47090,26 +47090,38 @@
 1 NAME Magdolna (Magdalena) /Pethő/
 1 SEX F
 1 FAMS @F2650@
+1 FAMC @F2664@
+1 REFN Q115870349
+2 TYPE manual
 1 NOTE Gersei Pethő (Petheő de Gerse); wife and widow of Šimun Keglević; mother of Ana, Ivan, Petar, Juraj and Franjo. Sources: Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.
-2 CONC v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 156.
+2 CONC v. Keglević, https://hbl.lzmk.hr/clanak/keglevic; Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 156. Wikidata item: Q115870349 (https://www.wikidata.org/wiki/Q115870349), 'Magdalena Pethö de
+2 CONC  Gerse': father and mother taken from Wikidata, which cites genealogics.org (person I00083840); not checked against primary sources.
 0 @I4317@ INDI
 1 NAME Petar (Péter) /Keglevich/
 1 SEX M
+1 BIRT
+2 DATE ABT 1485
 1 DEAT
 2 DATE ABT 1554
 1 FAMS @F2651@
 1 FAMC @F2652@
+1 REFN Q740184
+2 TYPE manual
 1 NOTE Keglević de Bužim; ban of Croatia, Slavonia and Dalmatia; captain of the cavalry of Jajce and ban of Jajce 1521-22; died 1554 or 1555; his tomb is at Pregrada. Father of eight sons, among them Šimun (
 2 CONC d. 1578). The lexicon makes him a son of Ivan, following I. Jurković; older literature, including Nagy Iván, identified him with Ivan's brother Petar, son of Šimun. Sources: Hrvatski biografski leksik
 2 CONC on (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, Petar (ban), https://hbl.lzmk.hr/clanak/keglevic-petar-ban, and s.v. Keglević; Nagy Iván, Magyarország családai, vol. 6, Keglevich, pp
-2 CONC . 152-156 (II. Péter).
+2 CONC . 152-156 (II. Péter). Born about 1485 according to Wikidata Q740184 (https://www.wikidata.org/wiki/Q740184), which names his father as Simeon Keglewyth de Porychane (Q115870346), the older view.
 0 @I4318@ INDI
-1 NAME Barbara
+1 NAME Barbara /Strezsemley/
 1 SEX F
 1 FAMS @F2651@
+1 FAMC @F2665@
+1 REFN Q115870347
+2 TYPE manual
 1 NOTE Wife of ban Petar Keglević, mentioned until 1554. Nagy Iván calls her Borbála Stresemley and names her as the mother of his sons, among them Simon; the lexicon notes that Ivan Tumpić of Zičan was call
 2 CONC ed Keglević's brother-in-law in 1535. Sources: Nagy Iván, Magyarország családai, vol. 6, Keglevich, p. 156; Hrvatski biografski leksikon (Leksikografski zavod Miroslav Krleža, online), s.v. Keglević, 
-2 CONC Petar (ban), https://hbl.lzmk.hr/clanak/keglevic-petar-ban.
+2 CONC Petar (ban), https://hbl.lzmk.hr/clanak/keglevic-petar-ban. Wikidata item: Q115870347 (https://www.wikidata.org/wiki/Q115870347), 'Barbara de Strezsemley': surname in this spelling and father taken fr
+2 CONC om Wikidata, which cites genealogics.org (person I00083877); not checked against primary sources.
 0 @I4319@ INDI
 1 NAME Ivan (János) /Keglevich/
 1 SEX M
@@ -47166,13 +47178,17 @@
 0 @I4327@ INDI
 1 NAME Miklós /Istvánffy/
 1 SEX M
+1 BIRT
+2 DATE 1538
 1 DEAT
 2 DATE 1615
 1 FAMS @F2657@
 1 FAMC @F2658@
+1 REFN Q900908
+2 TYPE manual
 1 NOTE Historian and vice-palatine (alnádor); died 1615 and was buried at Vinica. Married Erzsébet Both de Bajna, with whom he lived 35 years; their son Pál died young; daughters Éva (Mrs János Draskovich), 
 2 CONC Orsolya (Mrs János Dóczy de Lipcse) and Katalin (Mrs György Keglevich). Son of Pál Istvánffy; Nagy Iván names Pál's two wives, Hedvig Gyulay and Erzsébet Garai, without saying which was Miklós's mothe
-2 CONC r. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-260.
+2 CONC r. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-260. Birth year 1538 from Wikidata Q900908 (https://www.wikidata.org/wiki/Q900908).
 0 @I4328@ INDI
 1 NAME Erzsébet /Both/
 1 SEX F
@@ -47181,10 +47197,15 @@
 0 @I4329@ INDI
 1 NAME Pál /Istvánffy/
 1 SEX M
+1 DEAT
+2 DATE 1553
 1 FAMS @F2658@
 1 FAMC @F2661@
+1 REFN Q4956486
+2 TYPE manual
 1 NOTE Vice-governor (alispán) of Baranya county; captured by the Turks near Mohács in 1532 and ransomed; royal councillor and envoy to György Martinuzzi in 1549; died soon after 1552. Married first Hedvig G
-2 CONC yulay, second Erzsébet Garai; five children: János, István, Miklós, Kata and Zsófia. Son of István Istvánffy. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-259.
+2 CONC yulay, second Erzsébet Garai; five children: János, István, Miklós, Kata and Zsófia. Son of István Istvánffy. Source: Nagy Iván, Magyarország családai, vol. 5, Istvánffy, pp. 258-259. Death year 1553 
+2 CONC from Wikidata Q4956486 (https://www.wikidata.org/wiki/Q4956486).
 0 @I4330@ INDI
 1 NAME István /Istvánffy/
 1 SEX M
@@ -47270,4 +47291,35 @@
 1 HUSB @I4332@
 1 WIFE @I4333@
 1 CHIL @I19@
+0 @I4334@ INDI
+1 NAME Tamás /Pethő/
+1 SEX M
+1 FAMS @F2664@
+1 REFN Q115870350
+2 TYPE manual
+1 NOTE Gersei Pethő (Pethő de Gerse). Father of Magdolna, wife of Šimun Keglevich. Source: Wikidata Q115870350 (https://www.wikidata.org/wiki/Q115870350), 'Tamas Pethö de Gerse', which cites genealogics.org 
+2 CONC (person I00083841); no dates are given and Wikidata records no parents for him; not checked against primary sources.
+0 @I4335@ INDI
+1 NAME Magdolna /Sulyok/
+1 SEX F
+1 FAMS @F2664@
+1 REFN Q115870351
+2 TYPE manual
+1 NOTE Lekcsei Sulyok (Sulyok de Lekcse). Wife of Tamás Pethő and mother of Magdolna. Source: Wikidata Q115870351 (https://www.wikidata.org/wiki/Q115870351), 'Magdalena Sulyok de Lekese', which cites genealo
+2 CONC gics.org (person I00083842); no dates are given and Wikidata records no parents for her; not checked against primary sources.
+0 @I4336@ INDI
+1 NAME György /Strezsemley/
+1 SEX M
+1 FAMS @F2665@
+1 REFN Q115870348
+2 TYPE manual
+1 NOTE Castellan (Burggraf) and ban of Jajce according to Wikidata. Father of Barbara, wife of ban Petar Keglević. Source: Wikidata Q115870348 (https://www.wikidata.org/wiki/Q115870348), 'Georg de Strezsemle
+2 CONC y, Burggraf & Ban of Jajce', which cites genealogics.org (person I00083878); no dates are given and Wikidata records no parents for him; not checked against primary sources.
+0 @F2664@ FAM
+1 HUSB @I4334@
+1 WIFE @I4335@
+1 CHIL @I4316@
+0 @F2665@ FAM
+1 HUSB @I4336@
+1 CHIL @I4318@
 0 TRLR
