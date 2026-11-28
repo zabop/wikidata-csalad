@@ -9528,7 +9528,13 @@
 1 DEAT
 2 DATE 1975
 1 FAMS @F2625@
-1 NOTE Teacher, Érsekújvár district. Sources: Csehszlovákiai magyar tanítók almanachja (1934)
+1 FAMC @F2663@
+1 NOTE Roman Catholic cantor-teacher, trained in Pozsony (Bratislava). In 1934 taught at the Roman Catholic school of Bešeňov (Zsitvabesenyő), Érsekújvár district, together with his future wife: A csehszlová
+2 CONC kiai magyar tanítók almanachja (1934), p. 270. In 1939 both were state teachers at Kisdobrony and were moved to Nagykapos (Kárpáti Magyar Hírlap, 17 MAY 1939; Néptanítók Lapja, 1 JAN 1940); in 1946 bo
+2 CONC th were assigned to the civil school of Hajdúhadház (school report 1946, p. 6). Death notice as a retired teacher of Hajdúhadház, aged 65: Hajdú-Bihari Napló, 3 APR 1975. Family account of his trainin
+2 CONC g and of his move from Upper Hungary after refusing the Slovak oath: Korunk 2024/10, p. 13, note 21. Of these, the newspaper and school-report items were read as search excerpts, not full pages. Son o
+2 CONC f István Némethy and Erzsébet Fekete (family information). Research lead, not established: a young man of the same name won table-tennis tournaments at Kassa (Košice) in February 1929 (Prágai Magyar H
+2 CONC irlap, 23 and 27 FEB 1929), which may show where the family lived.
 0 @I1@ INDI
 1 NAME Gustav Adolph Eduard (Adolf) /Negro/
 1 SEX M
@@ -36107,7 +36113,9 @@
 2 DATE 2004
 1 FAMS @F2625@
 1 FAMC @F1@
-1 NOTE Teacher at Bešeňov (1934). Sources: teachers' almanac 1934
+1 NOTE Teacher at Bešeňov (1934), at the same school as her future husband: A csehszlovákiai magyar tanítók almanachja (1934), p. 270. As his wife, state teacher at Kisdobrony and Nagykapos 1939-41 (Kárpáti 
+2 CONC Magyar Hírlap, 17 MAY 1939; Hivatalos Közlöny, 15 JAN 1941); in 1946 assigned with him to the civil school of Hajdúhadház (school report 1946, p. 6); the newspaper and school-report items were read as
+2 CONC  search excerpts, not full pages.
 0 @I930@ INDI
 1 NAME Erzsébet
 1 SEX F
@@ -47240,4 +47248,26 @@
 0 @F2662@ FAM
 1 HUSB @I4331@
 1 CHIL @I4330@
+0 @I4332@ INDI
+1 NAME István /Némethy/
+1 SEX M
+1 BIRT
+2 DATE 1884
+1 DEAT
+2 DATE 1948
+1 FAMS @F2663@
+1 NOTE Father of the teacher E. N. Name and years from family information; his parents are not known.
+0 @I4333@ INDI
+1 NAME Erzsébet /Fekete/
+1 SEX F
+1 BIRT
+2 DATE 1880
+1 DEAT
+2 DATE 1962
+1 FAMS @F2663@
+1 NOTE Wife of István Némethy and mother of the teacher E. N. Name and years from family information; her parents are not known.
+0 @F2663@ FAM
+1 HUSB @I4332@
+1 WIFE @I4333@
+1 CHIL @I19@
 0 TRLR
